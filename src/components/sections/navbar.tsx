@@ -31,9 +31,13 @@ const menuItems = [
   { title: "About", subtitle: "Explore our story", href: "#intro" },
   { title: "Services", subtitle: "What we offer", href: "#services" },
   { title: "Portfolio", subtitle: "Our recent work", href: "#works" },
-  { title: "Testimonials", subtitle: "What couples say", href: "#testimonials" },
+  {
+    title: "Testimonials",
+    subtitle: "What couples say",
+    href: "#testimonials"
+  },
   { title: "FAQ", subtitle: "Common questions", href: "#faq" },
-  { title: "Contact", subtitle: "Get in touch", href: "#footer" },
+  { title: "Contact", subtitle: "Get in touch", href: "#footer" }
 ];
 
 export function Navbar({ data }: NavbarProps) {
@@ -58,12 +62,14 @@ export function Navbar({ data }: NavbarProps) {
         >
           <Image
             src="/assets/images/logo.png"
-            alt="Shanoory Logo"
+            alt="The Banquet Logo"
             width={24}
             height={24}
             className="w-8 h-8 rounded-full"
           />
-          <span className="font-semibold text-foreground mr-2 tracking-tighter">{data.brandName}</span>
+          <span className="font-semibold text-foreground mr-2 tracking-tighter">
+            {data.brandName}
+          </span>
         </Link>
 
         {/* Nav Actions */}
@@ -135,10 +141,10 @@ export function Navbar({ data }: NavbarProps) {
                       className={`block p-4 hover:bg-muted/50 transition-colors group ${
                         // Add border-right for items not in last column
                         (index + 1) % 3 !== 0 ? "lg:border-r border-border" : ""
-                        } ${
+                      } ${
                         // Add border-bottom for items not in last row
                         index < 3 ? "border-b border-border" : ""
-                        }`}
+                      }`}
                     >
                       <h3 className="font-semibold text-foreground group-hover:text-primary-600 transition-colors">
                         {item.title}
